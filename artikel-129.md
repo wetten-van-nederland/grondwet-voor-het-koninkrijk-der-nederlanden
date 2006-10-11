@@ -10,7 +10,7 @@ De leden worden gekozen op de grondslag van evenredige vertegenwoordiging binnen
 
 3
 
-De artikelen 53, tweede lid, en 59 zijn van toepassing.
+De artikelen 53, tweede lid, en 59 zijn van toepassing. Artikel 57a is van overeenkomstige toepassing.
 
 4
 
