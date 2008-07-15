@@ -7,7 +7,3 @@ Aan het hoofd van de provincie en de gemeente staan provinciale staten ondersche
 2
 
 Van het bestuur van de provincie maken ook deel uit gedeputeerde staten en de commissaris van de Koning, van het bestuur van de gemeente het college van burgemeester en wethouders en de burgemeester.
-
-3
-
-De commissaris van de Koning en de burgemeester zijn voorzitter van de vergaderingen van provinciale staten onderscheidenlijk de gemeenteraad.

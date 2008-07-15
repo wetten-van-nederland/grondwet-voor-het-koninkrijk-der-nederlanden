@@ -6,8 +6,4 @@ De leden van de Tweede Kamer worden rechtstreeks gekozen door de Nederlanders di
 
 2
 
-Van het kiesrecht is uitgesloten:
-
-a. hij die wegens het begaan van een daartoe bij de wet aangewezen delict bij onherroepelijke rechterlijke uitspraak is veroordeeld tot een vrijheidsstraf van ten minste een jaar en hierbij tevens is ontzet van het kiesrecht;
-
-b. hij die krachtens onherroepelijke rechterlijke uitspraak wegens een geestelijke stoornis onbekwaam is rechtshandelingen te verrichten.
+Van het kiesrecht is uitgesloten hij die wegens het begaan van een daartoe bij de wet aangewezen delict bij onherroepelijke rechterlijke uitspraak is veroordeeld tot een vrijheidsstraf van ten minste een jaar en hierbij tevens is ontzet van het kiesrecht.

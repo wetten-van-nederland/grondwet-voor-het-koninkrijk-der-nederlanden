@@ -20,7 +20,7 @@ Het formulier van afkondiging der wetten is het volgende:
 
 (De inhoud der wet).
 
-"Gegeven", enz.
+"Gegeven". enz.
 
 Ingeval een Koningin regeert of het Koninklijk gezag door een Regent of door de Raad van State wordt waargenomen, wordt de daardoor nodige wijziging in dit formulier gebracht.
 

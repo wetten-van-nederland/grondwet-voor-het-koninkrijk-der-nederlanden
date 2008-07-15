@@ -22,4 +22,4 @@ De wet regelt de voorzieningen bij in gebreke blijven ten aanzien van regeling e
 
 6
 
-De wet bepaalt welke belastingen door de besturen van provincies en gemeenten kunnen worden geheven en regelt hun financiële verhouding tot het rijk.
+De wet bepaalt welke belastingen door de besturen van provincies en gemeenten kunnen worden geheven en regelt hun financiële verhouding tot het Rijk.

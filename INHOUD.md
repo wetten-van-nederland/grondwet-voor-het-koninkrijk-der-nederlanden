@@ -159,5 +159,6 @@
 - [Artikel 142](artikel-142.md)
 - [Additionele artikelen](overig/Additionele-artikelen.md)
 - [Artikel I](artikel-I.md)
+- [Artikel II](artikel-II.md)
 - [Artikel IX](artikel-IX.md)
 - [Artikel XIX](artikel-XIX.md)
