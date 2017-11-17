@@ -6,7 +6,7 @@ De wet bepaalt in welke gevallen ter handhaving van de uit- of inwendige veiligh
 
 2
 
-Daarbij kan worden afgeweken van de grondwetsbepalingen inzake de bevoegdheden van de besturen van provincies, gemeenten en waterschappen, van de grondrechten geregeld in de artikelen 6, voor zover dit de uitoefening buiten gebouwen en besloten plaatsen van het in dit artikel omschreven recht betreft, 7, 8, 9, 12, tweede en derde lid, en 13, alsmede van artikel 113, eerste en derde lid.
+Daarbij kan worden afgeweken van de grondwetsbepalingen inzake de bevoegdheden van de besturen van provincies, gemeenten, openbare lichamen als bedoeld in artikel 132a en waterschappen, van de grondrechten geregeld in de artikelen 6, voor zover dit de uitoefening buiten gebouwen en besloten plaatsen van het in dit artikel omschreven recht betreft, 7, 8, 9, 12, tweede en derde lid, en 13, alsmede van artikel 113, eerste en derde lid.
 
 3
 
