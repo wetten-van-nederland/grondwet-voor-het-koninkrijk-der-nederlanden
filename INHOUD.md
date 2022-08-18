@@ -162,5 +162,6 @@
 - [Artikel I](artikel-I.md)
 - [Artikel II](artikel-II.md)
 - [Artikel IV](artikel-IV.md)
+- [Artikel VI](artikel-VI.md)
 - [Artikel IX](artikel-IX.md)
 - [Artikel XIX](artikel-XIX.md)
