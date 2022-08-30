@@ -1,6 +1,7 @@
 # Inhoud
 
 - [opschrift](overig/opschrift.md)
+- [Algemene bepaling](artikel-Algemene-bepaling.md)
 - [Hoofdstuk1 · Grondrechten](overig/Hoofdstuk-1.md)
 - [Artikel 1](artikel-001.md)
 - [Artikel 2](artikel-002.md)
@@ -159,9 +160,8 @@
 - [Artikel 141](artikel-141.md)
 - [Artikel 142](artikel-142.md)
 - [Additionele artikelen](overig/Additionele-artikelen.md)
-- [Artikel I](artikel-I.md)
-- [Artikel II](artikel-II.md)
 - [Artikel IV](artikel-IV.md)
+- [Artikel V](artikel-V.md)
 - [Artikel VI](artikel-VI.md)
 - [Artikel IX](artikel-IX.md)
 - [Artikel XIX](artikel-XIX.md)
