@@ -162,6 +162,5 @@
 - [Additionele artikelen](overig/Additionele-artikelen.md)
 - [Artikel IV](artikel-IV.md)
 - [Artikel V](artikel-V.md)
-- [Artikel VI](artikel-VI.md)
 - [Artikel IX](artikel-IX.md)
 - [Artikel XIX](artikel-XIX.md)
